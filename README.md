@@ -1,6 +1,6 @@
 # Biblioteca de skills de Ivan
 
-> Repo **PRIVADO**. 35 skills · actualizado 2026-07-11.
+> Repo **público**. 35 skills · actualizado 2026-07-11.
 > Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).
 > Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).
 

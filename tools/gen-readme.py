@@ -25,7 +25,7 @@ for d in sorted(os.listdir(f'{L}/skills')):
     p = f'{L}/skills/{d}/SKILL.md'
     if os.path.isfile(p): skills.setdefault(cat_of(d), []).append((d, desc(p)))
 out = [f'# Biblioteca de skills de Ivan\n',
- f'> Repo **PRIVADO**. {sum(len(v) for v in skills.values())} skills · actualizado {datetime.date.today().isoformat()}.',
+ f'> Repo **público**. {sum(len(v) for v in skills.values())} skills · actualizado {datetime.date.today().isoformat()}.',
  '> Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).',
  '> Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).\n',
  '⚠️ **Reglas**: cero secretos/IPs (aunque sea privado) · el código del pack Animmaster nunca entra · skills de terceros conservan su atribución/licencia.\n']

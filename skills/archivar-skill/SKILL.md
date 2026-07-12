@@ -20,6 +20,6 @@ Biblioteca: `/config/workspace/ivan-skills` (repo privado `guaderrama/skills`).
 6. **Reporta**: nombre, origen, SHA y recordatorio de licencia si el skill es de terceros (conservar atribución).
 
 ## Reglas
-- El repo es PRIVADO pero se trata como si fuera a filtrarse: cero secretos.
+- El repo es PÚBLICO: el barrido de secretos es OBLIGATORIO e inapelable — ante la duda, NO se archiva y se pregunta a Ivan.
 - El código fuente del pack Animmaster NUNCA entra (el skill awwwards-effects archivado solo lleva recetas/catálogo).
 - `~/.claude/vps-inventory.md` y archivos de `~/.secrets/` JAMÁS se archivan.
