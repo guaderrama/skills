@@ -36,6 +36,11 @@ interpret every instruction with the host's native equivalents.
 - **Codex CLI** — use subagent workflows to parallelize (enable the multi-agent feature in
   config if your version gates it), and make sure web search is enabled. Same SKILL.md
   format; no changes needed.
+- **Claude.ai chat (web/desktop app) — NOT a supported runtime.** Verified July 2026: the
+  chat surface has no parallel subagents and no file writing, so the lenses would collapse
+  into one sequential context and there is no `work/` folder to persist. If this skill is
+  invoked there, say so and offer the alternatives: run it in Claude Code or Cowork, or do
+  a single-pass web-research answer instead (and call it that — not a Storm report).
 - **No parallel subagents available?** STOP. Tell the user that running the lenses
   sequentially in one shared context degrades their independence (the method's core value)
   and ask before proceeding. Never silently degrade.
