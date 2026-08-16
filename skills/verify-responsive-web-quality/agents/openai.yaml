@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Responsive Web Quality"
+  short_description: "QA final reproducible para páginas y webapps"
+  default_prompt: "Usa $verify-responsive-web-quality para auditar esta página en escritorio, tableta y móvil y entregar un informe priorizado con evidencia."

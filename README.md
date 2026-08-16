@@ -1,8 +1,9 @@
 # Biblioteca de skills de Ivan
 
-> Repo **público**. 35 skills · actualizado 2026-07-11.
-> Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).
+> Repo **público**. 38 skills · actualizado 2026-08-16.
+> Instalar en Claude y Codex: `bash install.sh both all`. Para uno solo: `claude` o `codex` en lugar de `both`.
 > Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).
+> Procedencia de la suite web: [fuentes y commits verificados](provenance/web-experience-suite.sources.lock.yaml).
 
 ⚠️ **Reglas**: cero secretos/IPs (aunque sea privado) · el código del pack Animmaster nunca entra · skills de terceros conservan su atribución/licencia.
 
@@ -58,7 +59,7 @@
 | [seo-sitemap](skills/seo-sitemap/SKILL.md) | > Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "ge… |
 | [seo-technical](skills/seo-technical/SKILL.md) | > Technical SEO audit across 9 categories: crawlability, indexability, security, URL structure, mobile, Core Web Vitals, structured data, JavaScript r… |
 
-## web-studio (8)
+## web-studio (11)
 
 | Skill | Qué hace |
 |---|---|
@@ -66,8 +67,11 @@
 | [awwwards-effects](skills/awwwards-effects/SKILL.md) | Biblioteca PROPIA de 285 efectos web nivel Awwwards con código fuente completo (pack Animmaster comprado con permiso de reventa) + las recetas probada… |
 | [clone-reference](skills/clone-reference/SKILL.md) | Extrae PATRONES de un sitio de referencia (estructura de secciones, tipografía, paleta, modelo de interacción y motion) y los traduce al sistema del p… |
 | [competitive-intel](skills/competitive-intel/SKILL.md) | Inteligencia competitiva de PREVENTA para cerrar clientes con evidencia, no opiniones. Dado un negocio (nicho + ciudad) o una lista de URLs de competi… |
+| [design-polished-web-experiences](skills/design-polished-web-experiences/SKILL.md) | Art-direct or visually refine polished, responsive web pages and webapps through deliberate hierarchy, composition, typography, color, spacing, graphi… |
+| [direct-purposeful-web-motion](skills/direct-purposeful-web-motion/SKILL.md) | Use when a website or web app needs new or revised interface motion, microinteractions, component or route transitions, scroll storytelling, gesture a… |
 | [media-pipeline](skills/media-pipeline/SKILL.md) | Genera medios cinematográficos con Higgsfield (keyframe + clips de video IA con preflight de costo SIEMPRE) y los convierte con ffmpeg a frames WebP r… |
 | [motion-premium](skills/motion-premium/SKILL.md) | Vocabulario de animación premium GSAP ScrollTrigger + Lenis SIN secuencias de frames — parallax por capas, split-text reveals, galería horizontal pinn… |
 | [qa-premium](skills/qa-premium/SKILL.md) | El sello de calidad de los sitios construidos con el paquete ivan-web-studio. Ejecuta qa-check.mjs (Playwright + Lighthouse) que verifica HTML crudo l… |
 | [scroll-cinematic-pro](skills/scroll-cinematic-pro/SKILL.md) | Construye sitios con el efecto viral de "3D scroll" a nivel producción — un hero con video cinematográfico que se reproduce al ritmo del scroll (canva… |
+| [verify-responsive-web-quality](skills/verify-responsive-web-quality/SKILL.md) | Ejecuta QA final, acceptance testing, regresión o una auditoría responsive explícitamente completa y basada en evidencia para páginas y webapps. Usar … |
 

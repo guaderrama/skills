@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polished Web Experiences"
+  short_description: "Design polished, context-appropriate web interfaces"
+  default_prompt: "Use $design-polished-web-experiences to refine this page into a polished, responsive, accessible web experience appropriate to its context."

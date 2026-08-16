@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.1",
+  "mode": "comprehensive",
+  "verdict": "fail",
+  "target": {
+    "name": "Demo storefront",
+    "url": "https://example.test/",
+    "tested_at": "2026-08-14T18:00:00-07:00",
+    "scope": "Home y navegación principal; solo lectura",
+    "version": "build demo-42"
+  },
+  "environment": {
+    "browser": {"name": "Example Browser", "version": "1.0"},
+    "platform": "Desktop test environment",
+    "zoom_percent": 100,
+    "auth_state": "anonymous",
+    "test_data": "Static demo dataset",
+    "performance": {
+      "method": "Single-route laboratory trace",
+      "network_profile": "Unthrottled local profile",
+      "cpu_profile": "No CPU throttling",
+      "runs": 3
+    }
+  },
+  "viewports": [
+    {"id": "desktop-1440", "class": "desktop", "width": 1440, "height": 900, "basis": "Default wide QA viewport; no product breakpoint supplied"},
+    {"id": "tablet-768", "class": "tablet", "width": 768, "height": 1024, "basis": "Default intermediate QA viewport; no product breakpoint supplied"},
+    {"id": "mobile-390", "class": "mobile", "width": 390, "height": 844, "basis": "Default narrow QA viewport; no product breakpoint supplied"}
+  ],
+  "evidence": [
+    {"id": "EVID-001", "kind": "screenshot", "ref": "https://example.test/evidence/desktop-home.png"},
+    {"id": "EVID-002", "kind": "screenshot", "ref": "https://example.test/evidence/tablet-home.png"},
+    {"id": "EVID-003", "kind": "screenshot", "ref": "https://example.test/evidence/mobile-home.png"},
+    {"id": "EVID-004", "kind": "screenshot", "ref": "https://example.test/evidence/mobile-menu.png"},
+    {"id": "EVID-005", "kind": "layout-metric", "ref": "https://example.test/evidence/mobile-menu-metrics.json"},
+    {"id": "EVID-006", "kind": "focus-trace", "ref": "https://example.test/evidence/desktop-focus.json"},
+    {"id": "EVID-007", "kind": "motion-trace", "ref": "https://example.test/evidence/reduced-motion.json"},
+    {"id": "EVID-008", "kind": "console-export", "ref": "https://example.test/evidence/console.json"},
+    {"id": "EVID-009", "kind": "interaction-trace", "ref": "https://example.test/evidence/navigation-interaction.json"},
+    {"id": "EVID-010", "kind": "accessibility-snapshot", "ref": "https://example.test/evidence/accessibility.json"},
+    {"id": "EVID-011", "kind": "media-inspection", "ref": "https://example.test/evidence/media.json"},
+    {"id": "EVID-012", "kind": "performance-trace", "ref": "https://example.test/evidence/performance.json"},
+    {"id": "EVID-013", "kind": "state-inventory", "ref": "https://example.test/evidence/states.json"}
+  ],
+  "coverage": [
+    {
+      "id": "COV-001",
+      "route": "/",
+      "role": "visitor",
+      "viewport_id": "desktop-1440",
+      "state": "default",
+      "interaction": "Open and traverse primary navigation",
+      "motion_preference": "no-preference",
+      "checks": [
+        {"category": "layout", "outcome": "passed", "evidence_ids": ["EVID-001"], "finding_ids": []},
+        {"category": "interaction", "outcome": "passed", "evidence_ids": ["EVID-009"], "finding_ids": []},
+        {"category": "keyboard-focus", "outcome": "passed", "evidence_ids": ["EVID-006"], "finding_ids": []},
+        {"category": "accessibility", "outcome": "passed", "evidence_ids": ["EVID-010"], "finding_ids": []},
+        {"category": "media", "outcome": "passed", "evidence_ids": ["EVID-011"], "finding_ids": []},
+        {"category": "performance", "outcome": "passed", "evidence_ids": ["EVID-012"], "finding_ids": []},
+        {"category": "state", "outcome": "passed", "evidence_ids": ["EVID-013"], "finding_ids": []},
+        {"category": "runtime", "outcome": "passed", "evidence_ids": ["EVID-008"], "finding_ids": []}
+      ]
+    },
+    {
+      "id": "COV-002",
+      "route": "/",
+      "role": "visitor",
+      "viewport_id": "tablet-768",
+      "state": "default",
+      "interaction": "Open primary navigation",
+      "motion_preference": "no-preference",
+      "checks": [
+        {"category": "responsive", "outcome": "passed", "evidence_ids": ["EVID-002"], "finding_ids": []}
+      ]
+    },
+    {
+      "id": "COV-003",
+      "route": "/",
+      "role": "visitor",
+      "viewport_id": "mobile-390",
+      "state": "menu-open",
+      "interaction": "Open menu and scroll to its final action",
+      "motion_preference": "no-preference",
+      "checks": [
+        {"category": "responsive", "outcome": "failed", "evidence_ids": ["EVID-004", "EVID-005"], "finding_ids": ["LAYOUT-001"]}
+      ]
+    },
+    {
+      "id": "COV-004",
+      "route": "/",
+      "role": "visitor",
+      "viewport_id": "mobile-390",
+      "state": "default",
+      "interaction": "Load and navigate with reduced motion enabled",
+      "motion_preference": "reduce",
+      "checks": [
+        {"category": "motion", "outcome": "passed", "evidence_ids": ["EVID-003", "EVID-007"], "finding_ids": []}
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "LAYOUT-001",
+      "title": "El menú móvil oculta la acción primaria",
+      "category": "responsive",
+      "severity": "P1",
+      "claim_type": "observed",
+      "confidence": "high",
+      "status": "open",
+      "reproduced": true,
+      "route": "/",
+      "state": "menu-open",
+      "viewports": ["mobile-390"],
+      "steps": [
+        "Abrir la página a 390 × 844.",
+        "Activar el menú principal.",
+        "Desplazarse hasta el final del panel."
+      ],
+      "expected": "La acción primaria permanece visible y operable.",
+      "actual": "La barra inferior cubre completamente la acción primaria.",
+      "evidence_ids": ["EVID-004", "EVID-005"],
+      "next_action": "Verificar que el panel reserve el espacio de la barra inferior y repetir el mismo flujo."
+    }
+  ],
+  "summary": {"P0": 0, "P1": 1, "P2": 0, "observed": 1, "inferred": 0},
+  "limitations": [
+    "No se evaluaron flujos autenticados ni envíos de formularios."
+  ]
+}

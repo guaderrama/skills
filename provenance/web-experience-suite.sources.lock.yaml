@@ -1,0 +1,67 @@
+version: 1
+checked_at: "2026-08-16"
+policy:
+  mode: "original-synthesis"
+  vendored_code: false
+  note: "Las skills locales expresan un flujo propio. Estas fuentes se usan como inspiración y contraste, no como texto copiado."
+
+sources:
+  - repository: "https://github.com/pbakaus/impeccable"
+    commit: "7b646bafd60b9dd9828ce5c4c1a25691702c9e92"
+    commit_date: "2026-08-14"
+    license: "Apache-2.0"
+    license_file: "https://github.com/pbakaus/impeccable/blob/7b646bafd60b9dd9828ce5c4c1a25691702c9e92/LICENSE"
+    informs:
+      - "jerarquia y composicion visual"
+      - "tipografia, espaciado y consistencia"
+      - "rechazo de interfaces genericas"
+
+  - repository: "https://github.com/emilkowalski/skills"
+    commit: "78761e1b57f97dce65b983d640c70a68f39e8163"
+    commit_date: "2026-08-10"
+    license: "MIT"
+    license_file: "https://github.com/emilkowalski/skills/blob/78761e1b57f97dce65b983d640c70a68f39e8163/LICENSE"
+    informs:
+      - "criterio para decidir que animar"
+      - "revision e iteracion de movimiento"
+      - "vocabulario de animacion de interfaz"
+      - "frecuencia, modalidad y personalidad de movimiento"
+      - "easing, origen, continuidad y gestos"
+      - "revision estricta de motion craft"
+
+  - repository: "https://github.com/LottieFiles/motion-design-skill"
+    commit: "f9a8a041b85185ee4881b3471d3415e939aac772"
+    commit_date: "2026-05-18"
+    license: "MIT"
+    license_file: "https://github.com/LottieFiles/motion-design-skill/blob/f9a8a041b85185ee4881b3471d3415e939aac772/LICENSE"
+    informs:
+      - "direccion de movimiento expresivo"
+      - "jerarquia temporal y momentos protagonistas"
+
+  - repository: "https://github.com/greensock/gsap-skills"
+    commit: "aed9cfd3277740755f6bfc1155c7aa645403b760"
+    commit_date: "2026-04-21"
+    license: "MIT"
+    license_file: "https://github.com/greensock/gsap-skills/blob/aed9cfd3277740755f6bfc1155c7aa645403b760/LICENSE"
+    informs:
+      - "timelines coordinadas"
+      - "scroll narrativo"
+      - "rendimiento y limpieza de animaciones"
+
+  - repository: "https://github.com/MengTo/Skills"
+    commit: "22bacc4c4b5094001462d639df553a49a7642770"
+    commit_date: "2026-08-13"
+    license: "MIT"
+    license_file: "https://github.com/MengTo/Skills/blob/22bacc4c4b5094001462d639df553a49a7642770/LICENSE"
+    informs:
+      - "inspeccion de animaciones web en contexto real"
+      - "pruebas de inicio, mitad, final y movil"
+      - "deteccion de trabajo fuera de pantalla"
+
+  - resource: "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+    checked_at: "2026-08-16"
+    authority: "W3C Web Accessibility Initiative"
+    informs:
+      - "limite de tres destellos por segundo"
+      - "umbrales generales y de rojo saturado"
+      - "analisis de loops y presentacion maxima"

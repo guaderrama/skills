@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Purposeful Web Motion"
+  short_description: "Craft and review polished, accessible web motion"
+  default_prompt: "Use $direct-purposeful-web-motion to design, implement, or review purposeful web animation as requested, within the user's scope."
