@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2311130f'/%3E%3Cpath d='M8 16h16' stroke='%23d7ff4f' stroke-width='4'/%3E%3C/svg%3E">
+    <title>Design directions · Artboard Studio</title>
+    <link rel="stylesheet" href="studio.css">
+  </head>
+  <body>
+    <header class="studio-header">
+      <div class="studio-introduction">
+        <p class="eyebrow">$design · local artboard studio</p>
+        <h1 id="board-title">Design directions</h1>
+        <p id="board-brief" class="board-brief"></p>
+      </div>
+
+      <div class="studio-controls" aria-label="Artboard controls">
+        <label>
+          <span>View</span>
+          <select id="view-mode">
+            <option value="compare">Compare</option>
+            <option value="focus">Focus</option>
+          </select>
+        </label>
+        <label>
+          <span>Viewport</span>
+          <select id="viewport"></select>
+        </label>
+        <label>
+          <span>State</span>
+          <select id="state"></select>
+        </label>
+        <label class="toggle">
+          <input id="reduced-motion" type="checkbox">
+          <span>Reduce motion</span>
+        </label>
+      </div>
+
+      <div
+        id="design-parameters"
+        class="design-parameters"
+        aria-label="Design parameters"
+      ></div>
+
+      <div class="studio-feedback">
+        <p id="keyboard-hint" class="keyboard-hint">
+          Keyboard: <kbd>←</kbd> <kbd>→</kbd> move between directions;
+          <kbd>Enter</kbd> focuses the active direction.
+        </p>
+        <p id="live-status" class="live-status" role="status" aria-live="polite"></p>
+      </div>
+    </header>
+
+    <main id="artboard-grid" class="artboard-grid" aria-labelledby="board-title"></main>
+
+    <noscript>
+      Artboard Studio controls require JavaScript, but every design remains directly
+      viewable as its own file in <code>artboards/</code>.
+    </noscript>
+
+    <script src="design-data.js"></script>
+    <script src="studio.js"></script>
+  </body>
+</html>
