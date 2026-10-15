@@ -24,6 +24,9 @@ CATS = {
  '3d-y-media': ['blender-web-pipeline','threejs-webgl','lightweight-3d-effects','lottie-animations'],
  'investigacion': ['storm-research'], 'operaciones': ['auditoria-vps'],
 }
+# Viven en el kit privado ivan-web-studio (se instalan con su install.sh), no en esta biblioteca.
+KIT = ['art-direction-pro', 'awwwards-effects', 'clone-reference', 'competitive-intel', 'media-pipeline',
+       'motion-premium', 'qa-premium', 'scroll-cinematic-pro', 'seo-geo-foundation']
 LARGO_MAX = 150
 NO_DISPONIBLE = '(SKILL.md no disponible en esta máquina)'
 FILA = re.compile(r'^\| \[([^\]]+)\]\(skills/[^)]*\) \| (.*) \|$', re.MULTILINE)
@@ -125,7 +128,9 @@ def render(skills, fecha, de_terceros=()):
      'No pisa lo ya instalado si es distinto (para reemplazarlo: `--forzar`, guarda copia; para ver qué haría: '
      '`--simular`).',
      '> Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).',
-     '> Comprobar la biblioteca (sin red ni credenciales): `bash tests/correr.sh`.\n',
+     '> Comprobar la biblioteca (sin red ni credenciales): `bash tests/correr.sh`.',
+     f'> Los {len(KIT)} skills del kit de sitios web (' + ', '.join(KIT) + ') no están aquí: viven en '
+     'el kit privado `guaderrama/ivan-web-studio` y se instalan con su `install.sh`.\n',
      '⚠️ **Reglas**: el repo es público — cero secretos, IPs, rutas internas o datos de clientes · el código del pack '
      'Animmaster nunca entra · los skills de terceros conservan su licencia y su atribución.\n']
     for c in sorted(skills):
