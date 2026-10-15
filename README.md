@@ -1,10 +1,10 @@
 # Biblioteca de skills de Ivan
 
-> Repo **público**. 36 skills · actualizado 2026-08-29.
+> Repo **público**. 36 skills · actualizado 2026-10-15.
 > Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).
 > Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).
 
-⚠️ **Reglas**: cero secretos/IPs (aunque sea privado) · el código del pack Animmaster nunca entra · skills de terceros conservan su atribución/licencia.
+⚠️ **Reglas**: el repo es público — cero secretos, IPs, rutas internas o datos de clientes · el código del pack Animmaster nunca entra · los skills de terceros conservan su licencia y su atribución.
 
 ## 3d-y-media (4)
 
@@ -19,8 +19,8 @@
 
 | Skill | Qué hace |
 |---|---|
-| [archivar-skill](skills/archivar-skill/SKILL.md) | Archiva un skill en la biblioteca personal de Ivan (repo privado ivan-skills) y la sube a GitHub — copia el skill, pasa barrido de secretos, regenera … |
-| [caveman](skills/caveman/SKILL.md) | > Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler, articles, and pleasantries while keeping full technical accuracy. Use… |
+| [archivar-skill](skills/archivar-skill/SKILL.md) | Archiva un skill en la biblioteca personal de Ivan (repo PÚBLICO guaderrama/skills, clon local ivan-skills) y lo sube a GitHub con su OK — copia el CO… |
+| [caveman](skills/caveman/SKILL.md) | Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler, articles, and pleasantries while keeping full technical accuracy. Use w… |
 | [design](skills/design/SKILL.md) | Use when the user invokes $design or /design, requests interface exploration or multiple UI directions, asks to critique or refine a product design, n… |
 | [diagnose](skills/diagnose/SKILL.md) | Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use whe… |
 | [frontend-design](skills/frontend-design/SKILL.md) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and… |
@@ -44,20 +44,20 @@
 
 | Skill | Qué hace |
 |---|---|
-| [seo](skills/seo/SKILL.md) | > Comprehensive SEO analysis for any website or business type. Performs full site audits, single-page deep analysis, technical SEO checks (crawlabilit… |
-| [seo-audit](skills/seo-audit/SKILL.md) | > Full website SEO audit with parallel subagent delegation. Crawls up to 500 pages, detects business type, delegates to 6 specialists, generates healt… |
-| [seo-competitor-pages](skills/seo-competitor-pages/SKILL.md) | > Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "alternatives to X" pages, feature matrices, schema ma… |
-| [seo-content](skills/seo-content/SKILL.md) | > Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says "content quality", "E-E-A-T", "content analysis", "re… |
-| [seo-geo](skills/seo-geo/SKILL.md) | > Optimize content for AI Overviews (formerly SGE), ChatGPT web search, Perplexity, and other AI-powered search experiences. Generative Engine Optimiz… |
+| [seo](skills/seo/SKILL.md) | Comprehensive SEO analysis for any website or business type. Performs full site audits, single-page deep analysis, technical SEO checks (crawlability,… |
+| [seo-audit](skills/seo-audit/SKILL.md) | Full website SEO audit with parallel subagent delegation. Crawls up to 500 pages, detects business type, delegates to 6 specialists, generates health … |
+| [seo-competitor-pages](skills/seo-competitor-pages/SKILL.md) | Generate SEO-optimized competitor comparison and alternatives pages. Covers "X vs Y" layouts, "alternatives to X" pages, feature matrices, schema mark… |
+| [seo-content](skills/seo-content/SKILL.md) | Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says "content quality", "E-E-A-T", "content analysis", "read… |
+| [seo-geo](skills/seo-geo/SKILL.md) | Optimize content for AI Overviews (formerly SGE), ChatGPT web search, Perplexity, and other AI-powered search experiences. Generative Engine Optimizat… |
 | [seo-geo-foundation](skills/seo-geo-foundation/SKILL.md) | Fundación SEO + GEO para CUALQUIER sitio, incluido WordPress — genera (sitios nuevos) o audita e inyecta (sitios existentes) robots.txt con allow expl… |
-| [seo-hreflang](skills/seo-hreflang/SKILL.md) | > Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hr… |
-| [seo-images](skills/seo-images/SKILL.md) | > Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use … |
-| [seo-page](skills/seo-page/SKILL.md) | > Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says "… |
-| [seo-plan](skills/seo-plan/SKILL.md) | > Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap… |
-| [seo-programmatic](skills/seo-programmatic/SKILL.md) | > Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking autom… |
-| [seo-schema](skills/seo-schema/SKILL.md) | > Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results",… |
-| [seo-sitemap](skills/seo-sitemap/SKILL.md) | > Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "ge… |
-| [seo-technical](skills/seo-technical/SKILL.md) | > Technical SEO audit across 9 categories: crawlability, indexability, security, URL structure, mobile, Core Web Vitals, structured data, JavaScript r… |
+| [seo-hreflang](skills/seo-hreflang/SKILL.md) | Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct href… |
+| [seo-images](skills/seo-images/SKILL.md) | Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use wh… |
+| [seo-page](skills/seo-page/SKILL.md) | Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says "an… |
+| [seo-plan](skills/seo-plan/SKILL.md) | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. … |
+| [seo-programmatic](skills/seo-programmatic/SKILL.md) | Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automat… |
+| [seo-schema](skills/seo-schema/SKILL.md) | Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results", "… |
+| [seo-sitemap](skills/seo-sitemap/SKILL.md) | Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says "sitemap", "gene… |
+| [seo-technical](skills/seo-technical/SKILL.md) | Technical SEO audit across 9 categories: crawlability, indexability, security, URL structure, mobile, Core Web Vitals, structured data, JavaScript ren… |
 
 ## web-studio (8)
 
