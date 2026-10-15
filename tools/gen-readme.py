@@ -4,7 +4,7 @@ import os, re, datetime
 L = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {
  'web-studio': ['art-direction-pro','awwwards-effects','clone-reference','motion-premium','qa-premium','scroll-cinematic-pro','media-pipeline','competitive-intel'],
- 'seo-geo': [], 'ingenieria': ['diagnose','improve-codebase-architecture','grill-me','caveman','zoom-out','frontend-design','archivar-skill'],
+ 'seo-geo': [], 'ingenieria': ['diagnose','improve-codebase-architecture','grill-me','caveman','design','zoom-out','frontend-design','archivar-skill'],
  '3d-y-media': ['blender-web-pipeline','threejs-webgl','lightweight-3d-effects','lottie-animations'],
  'investigacion': ['storm-research'], 'operaciones': ['auditoria-vps'],
 }

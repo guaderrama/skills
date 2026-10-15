@@ -1,6 +1,6 @@
 # Biblioteca de skills de Ivan
 
-> Repo **público**. 35 skills · actualizado 2026-07-11.
+> Repo **público**. 36 skills · actualizado 2026-08-29.
 > Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).
 > Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).
 
@@ -15,12 +15,13 @@
 | [lottie-animations](skills/lottie-animations/SKILL.md) | After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interact… |
 | [threejs-webgl](skills/threejs-webgl/SKILL.md) | Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurat… |
 
-## ingenieria (7)
+## ingenieria (8)
 
 | Skill | Qué hace |
 |---|---|
 | [archivar-skill](skills/archivar-skill/SKILL.md) | Archiva un skill en la biblioteca personal de Ivan (repo privado ivan-skills) y la sube a GitHub — copia el skill, pasa barrido de secretos, regenera … |
 | [caveman](skills/caveman/SKILL.md) | > Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler, articles, and pleasantries while keeping full technical accuracy. Use… |
+| [design](skills/design/SKILL.md) | Use when the user invokes $design or /design, requests interface exploration or multiple UI directions, asks to critique or refine a product design, n… |
 | [diagnose](skills/diagnose/SKILL.md) | Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use whe… |
 | [frontend-design](skills/frontend-design/SKILL.md) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and… |
 | [grill-me](skills/grill-me/SKILL.md) | Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user … |
