@@ -1,6 +1,6 @@
 ---
 name: archivar-skill
-description: Archiva un skill en la biblioteca personal de Ivan (repo PÚBLICO guaderrama/skills, clon local ivan-skills) y lo sube a GitHub con su OK — copia el CONTENIDO real del skill (nunca enlaces), rechaza los privados (awwwards-effects, el pack de efectos, los del kit privado), pasa el barrido de secretos, regenera el README-índice y deja el commit listo. Usar cuando Ivan diga 'guarda este skill en mi biblioteca', 'archívalo en ivan-skills', 'agrega <skill> a la biblioteca', 'respalda este skill', o (EN) 'archive this skill', 'save to my skills library'. NO usar para: crear skills nuevos (skill-creator), mejorar uno existente (optimize-skill), ni propagar skills a un proyecto (sincronizar-template del template).
+description: "Archiva un skill en la biblioteca personal de Ivan (repo PÚBLICO guaderrama/skills, clon local ivan-skills) y lo sube a GitHub con su OK — copia el CONTENIDO real del skill (nunca enlaces), rechaza los privados (awwwards-effects, el pack de efectos, los del kit privado), pasa el barrido de secretos, regenera el README-índice y deja el commit listo. Usar cuando Ivan diga 'guarda este skill en mi biblioteca', 'archívalo en ivan-skills', 'agrega <skill> a la biblioteca', 'respalda este skill', o (EN) 'archive this skill', 'save to my skills library'. NO usar para: crear skills nuevos (skill-creator), mejorar uno existente (optimize-skill), ni propagar skills a un proyecto (sincronizar-template del template)."
 ---
 
 # Archivar skill en la biblioteca
