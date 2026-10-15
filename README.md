@@ -72,3 +72,9 @@
 | [qa-premium](skills/qa-premium/SKILL.md) | El sello de calidad de los sitios construidos con el paquete ivan-web-studio. Ejecuta qa-check.mjs (Playwright + Lighthouse) que verifica HTML crudo l… |
 | [scroll-cinematic-pro](skills/scroll-cinematic-pro/SKILL.md) | Construye sitios con el efecto viral de "3D scroll" a nivel producción — un hero con video cinematográfico que se reproduce al ritmo del scroll (canva… |
 
+## Atribución y licencias
+
+Los skills de terceros se publican con su licencia original dentro de su carpeta (`LICENSE.txt`) y sin cambios en su contenido. Origen exacto de cada uno (repositorio, commit verificado y titular): **[TERCEROS.md](TERCEROS.md)**.
+
+Skills de terceros (23): blender-web-pipeline, caveman, diagnose, frontend-design, grill-me, improve-codebase-architecture, lightweight-3d-effects, lottie-animations, seo, seo-audit, seo-competitor-pages, seo-content, seo-geo, seo-hreflang, seo-images, seo-page, seo-plan, seo-programmatic, seo-schema, seo-sitemap, seo-technical, threejs-webgl, zoom-out.
+

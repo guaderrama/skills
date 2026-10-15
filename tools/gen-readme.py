@@ -104,7 +104,20 @@ def desc(p):
     return d.replace('|', '\\|')
 
 
-def render(skills, fecha):
+def terceros(raiz, nombres):
+    """Skills con licencia propia en su carpeta (LICENSE*, LICENCE*, COPYING*): son de terceros."""
+    out = []
+    for n in nombres:
+        try:
+            archivos = os.listdir(os.path.join(raiz, 'skills', n))
+        except OSError:
+            continue
+        if any(a.upper().startswith(('LICENSE', 'LICENCE', 'COPYING')) for a in archivos):
+            out.append(n)
+    return sorted(out)
+
+
+def render(skills, fecha, de_terceros=()):
     out = ['# Biblioteca de skills de Ivan\n',
      f'> Repo **público**. {sum(len(v) for v in skills.values())} skills · actualizado {fecha}.',
      '> Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`).',
@@ -116,6 +129,13 @@ def render(skills, fecha):
         out.append('| Skill | Qué hace |')
         out.append('|---|---|')
         for n, d in skills[c]: out.append(f'| [{n}](skills/{n}/SKILL.md) | {d} |')
+        out.append('')
+    if de_terceros:
+        out.append('## Atribución y licencias\n')
+        out.append('Los skills de terceros se publican con su licencia original dentro de su carpeta (`LICENSE.txt`) y '
+                   'sin cambios en su contenido. Origen exacto de cada uno (repositorio, commit verificado y titular): '
+                   '**[TERCEROS.md](TERCEROS.md)**.\n')
+        out.append(f'Skills de terceros ({len(de_terceros)}): ' + ', '.join(de_terceros) + '.')
         out.append('')
     return '\n'.join(out) + '\n'
 
@@ -147,10 +167,11 @@ def main(argv=None):
             texto = anteriores.get(d, NO_DISPONIBLE)
         skills.setdefault(cat_of(d), []).append((d, texto))
     total = sum(len(v) for v in skills.values())
+    ajenos = terceros(raiz, [n for v in skills.values() for n, _ in v])
     m = re.search(r'actualizado (\d{4}-\d{2}-\d{2})\.', viejo)
-    nuevo = render(skills, m.group(1)) if m else None
+    nuevo = render(skills, m.group(1), ajenos) if m else None
     if nuevo != viejo:
-        nuevo = render(skills, datetime.date.today().isoformat())
+        nuevo = render(skills, datetime.date.today().isoformat(), ajenos)
     if a.comprobar:
         print('README al día' if nuevo == viejo else 'README desactualizado: corre tools/gen-readme.py')
         return 0 if nuevo == viejo else 1
