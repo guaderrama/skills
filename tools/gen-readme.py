@@ -124,7 +124,8 @@ def render(skills, fecha, de_terceros=()):
      '`--target codex|both`. Destinos: `$CLAUDE_SKILLS_DIR` (por defecto `~/.claude/skills`) y `$CODEX_HOME/skills`. '
      'No pisa lo ya instalado si es distinto (para reemplazarlo: `--forzar`, guarda copia; para ver qué haría: '
      '`--simular`).',
-     '> Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).\n',
+     '> Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).',
+     '> Comprobar la biblioteca (sin red ni credenciales): `bash tests/correr.sh`.\n',
      '⚠️ **Reglas**: el repo es público — cero secretos, IPs, rutas internas o datos de clientes · el código del pack '
      'Animmaster nunca entra · los skills de terceros conservan su licencia y su atribución.\n']
     for c in sorted(skills):
