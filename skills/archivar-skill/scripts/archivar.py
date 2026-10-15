@@ -55,6 +55,12 @@ EXT_CODIGO = (".js", ".mjs", ".ts", ".html", ".css", ".scss", ".glsl", ".frag", 
               ".jsx", ".tsx", ".txt", ".md")
 MIN_LARGO = 40
 UMBRAL_LINEAS_ARCHIVO, UMBRAL_PROPORCION, UMBRAL_TOTAL = 8, 0.25, 30
+# Los textos legales estándar (MIT, Apache...) vienen también en las librerías de los zips: no son
+# código del pack. Se ignoran los archivos de licencia y las líneas típicas de una licencia.
+ARCHIVO_LICENCIA = re.compile(r"(^|/)(LICEN[CS]E|COPYING|NOTICE)[^/]*$", re.IGNORECASE)
+LINEA_LEGAL = re.compile(r"permission is hereby granted|without warranty|the software is provided|licensed under|"
+                         r"copyright \(c\)|all rights reserved|merchantability|noninfringement|liable for any|"
+                         r"apache license|spdx-license-identifier|the above copyright notice", re.IGNORECASE)
 
 
 class Rechazo(Exception):
@@ -173,7 +179,7 @@ def indice_del_pack(pack: str) -> set[bytes]:
     def agrega(texto: str, origen: int) -> None:
         for linea in texto.splitlines():
             linea = linea.strip()
-            if len(linea) >= MIN_LARGO:
+            if len(linea) >= MIN_LARGO and not LINEA_LEGAL.search(linea):
                 origenes[_h(linea)].add(origen)
 
     for actual, dirs, archivos in os.walk(pack):
@@ -187,12 +193,13 @@ def indice_del_pack(pack: str) -> set[bytes]:
                         for i in z.infolist():
                             nombre = i.filename
                             if (i.is_dir() or not nombre.lower().endswith(EXT_CODIGO) or "__MACOSX" in nombre
-                                    or "node_modules" in nombre or i.file_size > 2_000_000):
+                                    or "node_modules" in nombre or i.file_size > 2_000_000
+                                    or ARCHIVO_LICENCIA.search(nombre)):
                                 continue
                             agrega(z.read(i).decode("utf-8", "replace"), n)
                 except (zipfile.BadZipFile, OSError):
                     continue
-            elif a.lower().endswith(EXT_CODIGO):
+            elif a.lower().endswith(EXT_CODIGO) and not ARCHIVO_LICENCIA.search(a):
                 texto = _es_texto(ruta)
                 if texto:
                     agrega(texto, n)
@@ -203,10 +210,11 @@ def codigo_del_pack(copia: str, indice: set[bytes]) -> list[str]:
     sospechosos, total = [], set()
     for actual, _, archivos in os.walk(copia):
         for a in archivos:
-            texto = _es_texto(os.path.join(actual, a))
+            texto = None if ARCHIVO_LICENCIA.search(a) else _es_texto(os.path.join(actual, a))
             if not texto:
                 continue
-            largas = {l.strip() for l in texto.splitlines() if len(l.strip()) >= MIN_LARGO}
+            largas = {l.strip() for l in texto.splitlines()
+                      if len(l.strip()) >= MIN_LARGO and not LINEA_LEGAL.search(l)}
             iguales = {_h(l) for l in largas} & indice
             total |= iguales
             if len(iguales) >= UMBRAL_LINEAS_ARCHIVO and len(iguales) / max(len(largas), 1) >= UMBRAL_PROPORCION:

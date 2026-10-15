@@ -219,6 +219,16 @@ class TestArchivar(Base):
         self.assertEqual(rc, 3, out)
         self.assertIn("código del pack", out)
 
+    @unittest.skipUnless(os.path.isdir(PACK), "el pack de efectos no está en esta máquina")
+    def test_licencias_no_son_codigo_del_pack(self):
+        """El texto MIT también viene en librerías de los zips: no debe confundirse con código del pack."""
+        with open(os.path.join(RAIZ, "skills", "grill-me", "LICENSE.txt")) as f:
+            mit = f.read()
+        cabecera = "/*\n" + mit + "*/\nexport const saludo = () => 'hola desde un skill propio';\n"
+        d = self.skill("con-licencia", archivos={"LICENSE.txt": mit, "assets/x.js": cabecera})
+        rc, out = self.archivar(d, pack=PACK)
+        self.assertEqual(rc, 0, out)
+
     def test_los_skills_actuales_pasan_la_politica(self):
         """Ningún skill real de la biblioteca (salvo los enlaces del kit) es rechazado: sin falsos positivos."""
         pack = PACK if os.path.isdir(PACK) else SIN_PACK
