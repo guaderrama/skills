@@ -22,7 +22,7 @@ CATS = {
  'web-studio': ['art-direction-pro','awwwards-effects','clone-reference','motion-premium','qa-premium','scroll-cinematic-pro','media-pipeline','competitive-intel'],
  'seo-geo': [], 'ingenieria': ['diagnose','improve-codebase-architecture','grill-me','caveman','design','zoom-out','frontend-design','archivar-skill'],
  '3d-y-media': ['blender-web-pipeline','threejs-webgl','lightweight-3d-effects','lottie-animations'],
- 'investigacion': ['storm-research'], 'operaciones': ['auditoria-vps'],
+ 'investigacion': ['storm-research'],
 }
 # Viven en el kit privado ivan-web-studio (se instalan con su install.sh), no en esta biblioteca.
 KIT = ['art-direction-pro', 'awwwards-effects', 'clone-reference', 'competitive-intel', 'media-pipeline',

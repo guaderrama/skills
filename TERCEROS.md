@@ -58,7 +58,7 @@ marcador `.ivan-web-studio-extra` (2 líneas que deja el instalador del kit).
 
 ## Skills propios
 
-`archivar-skill`, `auditoria-vps`, `design` (hecho con Codex) y `storm-research` son de Ivan y no llevan licencia de
+`archivar-skill`, `design` (hecho con Codex) y `storm-research` son de Ivan y no llevan licencia de
 terceros. Hoy no tienen ninguna licencia declarada (eso significa "todos los derechos reservados", aunque el repo
 sea público); elegir una es decisión de Ivan.
 

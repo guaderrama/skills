@@ -1,6 +1,6 @@
 # Biblioteca de skills de Ivan
 
-> Repo **público**. 27 skills · actualizado 2026-10-15.
+> Repo **público**. 26 skills · actualizado 2026-10-16.
 > Instalar en una máquina: `bash install.sh all` (o `bash install.sh <skill>`); para Codex o ambos: `--target codex|both`. Destinos: `$CLAUDE_SKILLS_DIR` (por defecto `~/.claude/skills`) y `$CODEX_HOME/skills`. No pisa lo ya instalado si es distinto (para reemplazarlo: `--forzar`, guarda copia; para ver qué haría: `--simular`).
 > Archivar uno nuevo: dile a Claude "guarda este skill en mi biblioteca" (skill archivar-skill).
 > Comprobar la biblioteca (sin red ni credenciales): `bash tests/correr.sh`.
@@ -35,12 +35,6 @@
 | Skill | Qué hace |
 |---|---|
 | [storm-research](skills/storm-research/SKILL.md) | Briefing HTML de investigación multi-perspectiva VERIFICADA (STORM adaptado, ~11-14 agentes por corrida) — sub-preguntas, 5 lentes expertos adaptados … |
-
-## operaciones (1)
-
-| Skill | Qué hace |
-|---|---|
-| [auditoria-vps](skills/auditoria-vps/SKILL.md) | Auditoria completa de todos los VPS de Hostinger: salud del sistema, seguridad, contenedores Docker, code-servers, procesos zombie, cron jobs, URLs, S… |
 
 ## seo-geo (13)
 
